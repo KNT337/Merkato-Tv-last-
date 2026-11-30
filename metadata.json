@@ -1,0 +1,6 @@
+{
+  "name": "Merkato TV Shopping | መርካቶ ቲቪ ገበያ",
+  "description": "Ethiopian television-broadcast home shopping and online marketplace connecting TV viewers to products via unique QR codes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
